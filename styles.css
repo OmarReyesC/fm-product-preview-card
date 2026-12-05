@@ -1,12 +1,12 @@
 @font-face {
   font-family: 'Montserrat';
-  src: url('./assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+  src: url('./assets/fonts/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
   font-weight: 500 700;
   font-style: normal;
 }
 @font-face {
   font-family: 'Fraunces';
-  src: url('./assets/fonts/Fraunces-VariableFont_wght.ttf') format('truetype');
+  src: url('./assets/fonts/Fraunces/Fraunces-VariableFont_SOFT\,WONK\,opsz\,wght.ttf') format('truetype');
   font-weight: 700;
   font-style: normal;
 }
@@ -17,13 +17,15 @@
   --font-weight-medium: 500;
   --font-weight-bold: 700; 
   --font-size-base: 0.875rem;
-  --font-size-lg: 2rem;
+  --font-size-lg: 1.75rem;
   --color-primary-1: hsl(158, 36%, 37%);
   --color-primary-2: hsl(158, 42%, 18%);
   --color-neutral-1: hsl(212, 21%, 14%);
   --color-neutral-2: hsl(228, 12%, 48%);
   --color-neutral-3: hsl(30, 38%, 92%);
   --color-neutral-4: hsl(0, 0%, 100%);
+  --space-xs: 0.875rem;
+  --space-sm: 1rem;
   --space-lg: 2rem;
   --space-xl: 2.5rem;
 }
@@ -69,4 +71,55 @@ p {
   font-size: var(--font-size-base);
   color: var(--color-neutral-2);
   line-height: 1.5;
+}
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem var(--space-sm);
+}
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-neutral-4);
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+.product-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-lg);
+}
+.price-container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+.current-price {
+  font-family: var(--font-secondary);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  color: var(--color-primary-1);
+}
+.original-price {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-2);
+  text-decoration: line-through;
+}
+.add-to-cart-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-sm);
+  background-color: var(--color-primary-1);
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-neutral-4);
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
 }
