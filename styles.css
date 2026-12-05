@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./assets/fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 500 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Fraunces';
+  src: url('./assets/fonts/Fraunces-VariableFont_wght.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+:root {
+  --font-primary: 'Montserrat', sans-serif;
+  --font-secondary: 'Fraunces', serif;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700; 
+  --font-size-base: 0.875rem;
+  --font-size-lg: 2rem;
+  --color-primary-1: hsl(158, 36%, 37%);
+  --color-primary-2: hsl(158, 42%, 18%);
+  --color-neutral-1: hsl(212, 21%, 14%);
+  --color-neutral-2: hsl(228, 12%, 48%);
+  --color-neutral-3: hsl(30, 38%, 92%);
+  --color-neutral-4: hsl(0, 0%, 100%);
+  --space-lg: 2rem;
+  --space-xl: 2.5rem;
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-1);
+  background-color: var(--color-neutral-3);
+  min-height: 100dvh;
+}
+img {
+  display: block;
+  max-width: 100%; /*so responsive images do not overflow*/
+  height: auto;
+}
+
+/*Font styles*/
+h1 {
+  font-family: var(--font-secondary);
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-lg);
+  color: var(--color-neutral-1);
+}
+h2 {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-2);
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+}
+p {
+  font-family: var(--font-primary);
+  font-weight: var(--font-weight-medium);
+  font-size: var(--font-size-base);
+  color: var(--color-neutral-2);
+  line-height: 1.5;
+}
